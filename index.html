@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form - Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrapper">
+        <h2>Get in Touch </h2>
+        <p class="sub-text">We would love to hear from you! Fill out the form below.</p>
+
+        <form id="contactForm" class="form-box">
+
+            <div class="input-group">
+                <label>Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <small id="nameError" class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="text" id="email" placeholder="Enter your email">
+                <small id="emailError" class="error"></small>
+            </div>
+
+            <div class="input-group">
+                <label>Message</label>
+                <textarea id="message" placeholder="Type your message"></textarea>
+                <small id="messageError" class="error"></small>
+            </div>
+
+            <button type="submit" class="btn">Submit</button>
+
+            <p id="successMsg" class="success"></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
